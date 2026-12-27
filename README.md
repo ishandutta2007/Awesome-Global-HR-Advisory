@@ -123,6 +123,16 @@ The global Employer of Record (EOR) and HR compliance advisory market is estimat
 3. Include accurate pricing/free-tier details (for SaaS) or the GitHub star badge (for open-source).
 4. Open a Pull Request!
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-HR-Advisory&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-HR-Advisory&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Global HR Advisory**! If you found this repository helpful, please consider giving it a ⭐ **star**, **forking** it, or **sharing** it with your People Ops and HR network.
+
+☕ You can also support ongoing curation and maintenance by buying me a coffee via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007).
+
 ## ⚖️ Disclaimer
 
 This repository is for informational purposes only and does not constitute legal, tax, or HR compliance advice. Always consult qualified local employment counsel before making cross-border hiring, classification, or termination decisions.
