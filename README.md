@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Rippling Global HR Advisor](https://rippling.com)**  
-
-  On-demand HR advisory and compliance platform connecting distributed teams with certified HR experts, localized handbook builders, and real-time labor law alerts.
-
-
-
-- **[Mineral](https://trustmineral.com)**  
-
-  HR compliance and advisory platform combining live certified HR advisor access with smart employee handbook builders, multi-state/regional law alerts, and HR assessments.
-
-
-
-- **[SixFifty](https://sixfifty.com)**  
-
-  Automated employment legal advisory platform generating customized, jurisdiction-specific employee handbooks, workplace policies, and global hiring documentation.
-
-
-
-- **[Velocity Global (Pebl)](https://velocityglobal.com)**  
-
-  Global workforce expansion and advisory provider offering in-country HR experts, statutory labor law guidance, market-entry playbooks, and compliant employment frameworks across 185+ countries.
-
-
-
-- **[Deel (Deel IQ & Global Hiring Guides)](https://deel.com)**  
-
-  AI-powered global HR advisory and compliance suite providing instant answers on local labor laws, statutory benefits, notice periods, and worker classification across 150+ countries.
-
-
-
-- **[Remote (Global HR Advisory & Country Explorer)](https://remote.com)**  
-
-  International employment advisory platform offering localized legal/HR expertise, country-specific hiring guides, IP protection advisory, and statutory compliance support.
-
-
-
-- **[Oyster (Global Employment Advisory)](https://oysterhr.com)**  
-
-  Cross-border HR platform providing localized HR guidance, country hiring playbooks, statutory termination support, and global benefits benchmarking across 180+ countries.
-
-
-
-- **[Globalization Partners (G-P Gia)](https://globalization-partners.com)**  
-
-  AI-driven global HR compliance advisor built on vetted international legal and HR intelligence to guide cross-border contracts, handbooks, and employee relations.
-
-
-
-- **[Safeguard Global](https://safeguardglobal.com)**  
-
-  Global workforce advisory and payroll partner delivering in-country HR consulting, statutory compliance monitoring, and international expansion support.
-
-
-
-- **[SHRM (Society for Human Resource Management)](https://shrm.org)**  
-
-  Global HR professional association and advisory knowledge hub offering HR policy templates, ask-an-advisor services, compliance toolkits, and international workforce research.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Rippling Global HR Advisor](https://rippling.com)** | On-demand HR advisory and compliance platform connecting distributed teams with certified HR experts, localized handbook builders, and real-time labor law alerts. | Starts at **$8/employee/month** (plus monthly base platform fee; modular add-ons). | No self-serve free trial (guided demo only); eligible US VC-backed startups can apply for up to **6 months free** via startup promos. |
+| **[Mineral](https://trustmineral.com)** | HR compliance and advisory platform combining live certified HR advisor access with smart employee handbook builders, multi-state/regional law alerts, and HR assessments. | Custom quote-based (scales by company size and tier; often bundled via insurance brokers/PEOs). | No self-serve free trial (guided demo only); may be included at no extra cost through partner benefits brokers or payroll providers. |
+| **[SixFifty](https://sixfifty.com)** | Automated employment legal advisory platform generating customized, jurisdiction-specific employee handbooks, workplace policies, and global hiring documentation. | Starts around **$399–$1,200/year** (scales by employee count and number of states/jurisdictions). | No instant self-serve free trial (demo required); offers evaluation/"Try for Free" access upon demo completion. |
+| **[Velocity Global (Pebl)](https://velocityglobal.com)** | Global workforce expansion and advisory provider offering in-country HR experts, statutory labor law guidance, market-entry playbooks, and compliant employment frameworks across 185+ countries. | EOR starts at **$399/employee/month**; Contractor management starts at **$60/contractor/month**. | No free trial (demo/custom quote required due to legal EOR employment liability). |
+| **[Deel (Deel IQ & Global Hiring Guides)](https://deel.com)** | AI-powered global HR advisory and compliance suite providing instant answers on local labor laws, statutory benefits, notice periods, and worker classification across 150+ countries. | Deel HR Core starts at **$5/employee/month**; Contractor at **$49/month**; EOR at **$599/month** (Deel IQ included). | No permanent free tier on current Core plans; lightweight account creation & sales demos available before billing. |
+| **[Remote (Global HR Advisory & Country Explorer)](https://remote.com)** | International employment advisory platform offering localized legal/HR expertise, country-specific hiring guides, IP protection advisory, and statutory compliance support. | HRIS starts at **$12/user/month**; Global Payroll at **$19/employee/month**; Contractor at **$29/month**; EOR at **$599/month**. | No permanent free tier; free account signup to preview self-serve components before active worker billing. |
+| **[Oyster (Global Employment Advisory)](https://oysterhr.com)** | Cross-border HR platform providing localized HR guidance, country hiring playbooks, statutory termination support, and global benefits benchmarking across 180+ countries. | Contractor starts at **$29/contractor/month**; Global Payroll at **$29/person/month**; EOR at **$599/employee/month**. | **30-day free trial** on the Contractor plan; no free trial on EOR (demo required). |
+| **[Globalization Partners (G-P Gia)](https://globalization-partners.com)** | AI-driven global HR compliance advisor built on vetted international legal and HR intelligence to guide cross-border contracts, handbooks, and employee relations. | G-P Gia Individual starts at **$450–$500/month**; Teams at **$500–$550/seat/month** (G-P Contractor at $39/mo; EOR at $599/mo). | **14-day free trial** for G-P Gia (covers conversational compliance & document generation). |
+| **[Safeguard Global](https://safeguardglobal.com)** | Global workforce advisory and payroll partner delivering in-country HR consulting, statutory compliance monitoring, and international expansion support. | Contractor management starts at **$10/contractor/month** (1–10 contractors, $5/mo for 11+); EOR starts around **$699/employee/month**. | No free trial (custom consultation and platform demo required). |
+| **[SHRM (Society for Human Resource Management)](https://shrm.org)** | Global HR professional association and advisory knowledge hub offering HR policy templates, ask-an-advisor services, compliance toolkits, and international workforce research. | Global Membership at **$118/year**; US Professional Membership at **$299/year**; Student at **$49/year**. | No standard free trial; non-members get limited public access (**1 free article/month**). |
 
 
 
