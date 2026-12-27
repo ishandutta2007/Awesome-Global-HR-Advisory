@@ -60,7 +60,7 @@ The global Employer of Record (EOR) and HR compliance advisory market is estimat
 
 ## 💻 Open-Source GitHub Projects
 
-*Sorted descending by GitHub star count. Click any star badge to view stargazers.*
+*Sorted descending by GitHub Stars_Count. Click any Stars_Badge to view stargazers.*
 
 - **[n8n](https://github.com/n8n-io/n8n)** [![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform for automating periodic handbook acknowledgment reminders, probation review alerts, and regulatory update notifications.
@@ -120,7 +120,7 @@ The global Employer of Record (EOR) and HR compliance advisory market is estimat
 
 1. Fork this repository.
 2. Add your SaaS platform or open-source HR advisory tool in the appropriate section (maintaining the sort order).
-3. Include accurate pricing/free-tier details (for SaaS) or the GitHub star badge (for open-source).
+3. Include accurate pricing/free-tier details (for SaaS) or the GitHub Stars_Badge (for open-source).
 4. Open a Pull Request!
 
 ## ⭐ Star History
